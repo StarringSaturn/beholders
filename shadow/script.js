@@ -9,7 +9,7 @@ const charInfo = new Map([["rg", ["Rory", "sweetened grace","she/her","Penelope 
     ["ok", ["Oz", "a storm's end, relief", "he/him", "Szymae Ichtamor", "Observer", "Seems very breakable, though more present under night's light."]],
     ["mk", ["Madyson", "the encouraging reprieve", "she/her", "Ajax Theodan", "Meeting Planner", "Hardly visible, ever the caretaker as illnesses do not reach her."]],
     ["jk", ["Joy", "comforting happiness, woe's release", "she/her", "Melanie Fluv", "Event Planner", "It is when you can't find her that spells trouble."]],
-    ["di", ["Dusk Inizio", "", "she/her", "Rory Grae", "The Blinding Serpent", ""]]])
+    ["di", ["Dusk Inizio", "", "", "", "The Blinding Serpent", ""]]])
 let alreadyClear = true;
 let toggled = false;
 let time = document.cookie.split('time=dusk;');
