@@ -46,11 +46,15 @@
     padding-bottom:20px;
     /*justify-content: center;*/
 }
+.gallery{
+    flex-direction:column;
+}
 .galleryPic{
     background-size: cover;
     background-position: center;
     height: 450px;
     width: 100%;
+    max-width:600px;
     position:relative;
     z-index:3;
     border-style: ridge;
