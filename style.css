@@ -14,7 +14,7 @@
 .emblemgrid {
     grid-template-columns: repeat(3, 300px);
 }
-.pagegrid.collapsed, .familyInfo.collapsed, .emblemgrid.collapsed {
+.pagegrid.collapsed, .familyInfo.collapsed, .emblemgrid.collapsed, .alternateart.collapsed {
     max-height: 0px;
     visibility: collapse;
 }
@@ -41,10 +41,19 @@
     cursor: pointer;
     background-color:#0000;
 }
-.character {
+.character, .gallery {
     display: flex;
     padding-bottom:20px;
     /*justify-content: center;*/
+}
+.galleryPic{
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    width: 100%;
+    position:relative;
+    z-index:3;
+    border-style: ridge;
 }
 .characterPic {
     background-size: cover;
@@ -108,7 +117,7 @@
 .risiTitle.cannotSee{
     background-image:url(error);
 }
-.familyinfo {
+.familyinfo, .alternateart {
     position: relative;
     z-index: 9;
     background-color: #030104;
