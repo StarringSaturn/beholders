@@ -7,7 +7,7 @@ const charInfo = new Map([["vr2", ["Vesper", "your doom","he/him","Dean Hellion"
     ["zb", ["Zenith", "destruction as a means for creating", "he/him", "Evelyn Reign", "Tracker", "Heightened senses, able to put a name to an 'off' feeling."]],
     ["ab", ["Aileen", "the great recall, everything forged will be destroyed", "she/her", "Nala Axel", "Executioner", "Along with her obliviounds, cleansing the world of its worse."]]])
 const altArtInfo = document.getElementById("alternateart");
-const altArt = new Map([["blais", [["Zenith_Kris", "kristober", "December 23, 2026"]]]]);
+const altArt = new Map([["blais", [["Zenith_Kris", "kristober", "December 23, 2026"],["Zenith_Kris", "kristober", "December 23, 2026"]]]]);
 let alreadyClear = true;
 let toggled = false;
 function clear(){
@@ -38,7 +38,6 @@ function fillInFamily(family) {
         let thisPic = currentAA[i];
         altArtInfo.innerHTML += `<div id="gallery" class="gallery">
         <img class="galleryPic" style="background-image:url('images/${thisPic[0]}.png');"/>
-        <div class="characterInfo">
         <p> Credits to the incredible ${thisPic[1]}, provided ${thisPic[2]}</p>
         </div>
         `
