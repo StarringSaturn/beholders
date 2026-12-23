@@ -6,13 +6,17 @@ const charInfo = new Map([["vr2", ["Vesper", "your doom","he/him","Dean Hellion"
     ["vr3", ["Vela", "your downfall", "she/her", "Zane Fluv", "Witch", "Proficient in magic, especially when it comes to flames."]],
     ["zb", ["Zenith", "destruction as a means for creating", "he/him", "Evelyn Reign", "Tracker", "Heightened senses, able to put a name to an 'off' feeling."]],
     ["ab", ["Aileen", "the great recall, everything forged will be destroyed", "she/her", "Nala Axel", "Executioner", "Along with her obliviounds, cleansing the world of its worse."]]])
+const altArtInfo = document.getElementById("alternateart");
+const altArt = new Map([["blais", ["Zenith_Kris", "kristober", "December 23, 2026"]]]);
 let alreadyClear = true;
 let toggled = false;
 function clear(){
     familyInfo.innerHTML = ``;
+    altArtInfo.innerHTML = ``;
 }
 function fillInFamily(family) {
     currentFamily = families.get(family);
+    currentAA = altArt.get(family);
     clear();
     familyInfo.innerHTML += `<h1 style="text-align:center">${family.toUpperCase()} - ${familyNameDef.get(family)}</h1>`
     for (let i = 0; i < currentFamily.length; i++) {
@@ -29,6 +33,16 @@ function fillInFamily(family) {
             </div>
         </div>`;
     }
+    for (let i=0; i<currentAA.length;i++){
+        altArtInfo.classList.toggle("collapsed");
+        let thisPic = currentAA[i];
+        altArtInfo.innerHTML += `<div id="gallery" class="gallery">
+        <img class="galleryPic" style="background-image:url('images/${thisPic[0]}.png');"/>
+        <div class="characterInfo">
+        <p> Credits to the incredible ${thisPic[1]}, provided ${thisPic[2]}</p>
+        </div>
+        `
+    }
 }
 function switchDisplay(on) {
     if (!on && alreadyClear) {
@@ -36,6 +50,7 @@ function switchDisplay(on) {
     }
     else if (on) {
         alreadyClear = false;
+        altArtInfo.classList.toggle("collapsed");
     }
     else if (!on) {
         alreadyClear = true;
