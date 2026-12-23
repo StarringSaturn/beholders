@@ -10,6 +10,8 @@ const altArtInfo = document.getElementById("alternateart");
 const altArt = new Map([["blais", [["Zenith_Kris", "kristober", "December 23, 2026", "Zenith Blais"]]]]);
 let alreadyClear = true;
 let toggled = false;
+familyInfo.classList.toggle("collapsed");
+altArtInfo.classList.toggle("collapsed");
 function clear(){
     familyInfo.innerHTML = ``;
     altArtInfo.innerHTML = ``;
