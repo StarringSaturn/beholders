@@ -49,16 +49,18 @@
 .alternateart{
     display:flex;
     flex-direction:row;
+    background: -webkit-linear-gradient(#030104, #100);
 }
 .gallery{
     flex-direction:column;
     padding-right:50px;
     align-items:center;
+    flex-grow: 1;
 }
 .galleryPic{
     background-size: cover;
     background-position: center;
-    height: 500px;
+    height: 600px;
     width: 100%;
     max-width:600px;
     position:relative;
