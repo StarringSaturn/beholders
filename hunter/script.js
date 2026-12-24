@@ -35,6 +35,7 @@ function fillInFamily(family) {
             </div>
         </div>`;
     }
+    if(currentAA){
     for (let i=0; i<currentAA.length;i++){
         let thisPic = currentAA[i];
         altArtInfo.innerHTML += `<div id="gallery" class="gallery">
@@ -44,6 +45,7 @@ function fillInFamily(family) {
         <p> Provided ${thisPic[2]}</p>
         </div>
         `
+    }
     }
 }
 function switchDisplay(on) {
